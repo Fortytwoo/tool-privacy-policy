@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>MEDIEC TOOL 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --text: #1f2937;
+      --muted: #5f6b7a;
+      --line: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+
+    main {
+      width: min(880px, calc(100% - 32px));
+      margin: 32px auto;
+      padding: 40px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .date {
+      margin: 0 0 28px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 20px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 28px 20px 44px;
+        border: 0;
+        border-radius: 0;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MEDIEC TOOL 隐私政策</h1>
+    <p class="date">生效日期：2026-05-22</p>
+
+    <p>MEDIEC TOOL 是面向授权用户的浏览器扩展，用于在完成身份校验后，协助用户访问组织授权的业务系统，并在受控环境中完成必要的安全设备交互。本隐私政策说明扩展会处理哪些数据、如何使用这些数据，以及如何保护敏感信息。</p>
+
+    <h2>处理的数据</h2>
+    <ul>
+      <li>身份与授权状态：包括登录状态、用户身份校验结果、用户显示信息和授权状态，用于判断当前用户是否可以使用扩展功能。</li>
+      <li>服务会话信息：扩展在用户授权后获得的临时会话凭据，用于维持扩展与授权服务之间的认证连接。</li>
+      <li>资源分配与运行状态：包括分配状态、连接状态、排队状态、操作结果、错误码和必要的诊断摘要。</li>
+      <li>业务请求处理数据：扩展可能会处理完成业务系统安全校验所需的请求与响应数据。这些数据仅用于当前授权流程下的必要交互。</li>
+      <li>目标系统会话状态：在获得授权后，扩展可能会协助写入或更新目标业务系统所需的会话状态，以便用户访问被授权的业务资源。</li>
+      <li>本地诊断日志：包括扩展运行状态、连接状态和错误信息，用于问题排查和服务维护。</li>
+    </ul>
+
+    <h2>数据用途</h2>
+    <ul>
+      <li>权限校验：确认用户身份和授权状态，防止未授权访问。</li>
+      <li>服务连接：维持扩展与授权服务之间的认证连接和状态同步。</li>
+      <li>业务访问：协助用户访问组织授权的业务系统，并完成必要的安全校验流程。</li>
+      <li>状态展示：在扩展界面中展示登录状态、连接状态、授权状态、操作结果和必要的诊断信息。</li>
+      <li>安全审计与维护：用于问题定位、异常排查、服务稳定性维护和必要的安全审计。</li>
+    </ul>
+
+    <h2>数据共享</h2>
+    <p>MEDIEC TOOL 不会出售用户数据。扩展仅会在实现上述功能所必需的范围内，与组织授权的服务、身份校验系统和目标业务系统通信。扩展不会将数据提供给与功能无关的第三方。</p>
+
+    <h2>敏感数据保护</h2>
+    <p>扩展不会在普通用户界面中展示敏感凭据明文，例如会话凭据、授权码、密钥或目标系统会话内容。本地诊断信息会尽量避免记录敏感字段；在需要记录用于排查的问题信息时，会对敏感内容进行脱敏处理。</p>
+    <p>业务请求处理数据仅用于当前授权流程中的必要交互，不会用于本政策所述功能以外的目的。目标系统会话状态仅在授权范围内使用，不会展示给普通用户，也不会被扩展用于无关用途。</p>
+
+    <h2>数据保留</h2>
+    <p>扩展会在本地保存维持功能运行所需的最少状态信息，例如会话状态、认证流程状态和诊断状态。用户退出登录后，扩展会删除本地保存的服务会话信息。服务端保存的授权、操作记录和审计数据由组织内部的数据保留策略控制。</p>
+
+    <h2>用户控制</h2>
+    <p>用户可以在扩展界面中查看当前登录状态、连接状态、授权状态和本地诊断摘要，并可清除或导出本地诊断信息。用户退出登录后，本地服务会话信息会被删除。</p>
+
+    <h2>联系方式</h2>
+    <p>如需咨询隐私、数据处理或账号授权问题，请通过 MEDIEC TOOL 扩展内的反馈入口联系维护人员。</p>
+  </main>
+</body>
+</html>
